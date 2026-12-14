@@ -11,7 +11,7 @@ public class MisionMarte {
         rayo.recibirImpacto();
         System.out.println(rayo);
 
-        rayo.cambiarArma(new Arma("MISIL", 25));
+        rayo.cambiarArma(new Arma("MISIL puta pesadilla", 25));
         System.out.println(rayo.disparar());
     }
 }
