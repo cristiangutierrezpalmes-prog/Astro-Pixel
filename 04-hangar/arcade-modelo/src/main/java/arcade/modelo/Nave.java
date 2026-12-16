@@ -2,10 +2,6 @@ package arcade.modelo;
 
 import java.util.Objects;
 
-package arcade.modelo;
-
-import java.util.Objects;
-
 /**
  * Nave del jugador en ASTRO PIXEL.
  *
